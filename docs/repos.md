@@ -96,3 +96,30 @@ Checked 2026-11-24 from each GitHub page. Versions move. Re-read the upstream RE
 1. Open the HTML preview full screen.
 2. Record 15 seconds.
 3. Or, on their computer: `ffmpeg -framerate 24 -i frame-%04d.png -c:v libx264 -pix_fmt yuv420p out.mp4`
+
+## More repos to study (researched 2026-12-02)
+
+Checked with the GitHub search API on 2026-12-02 (licence, stars, last push, archived); the READMEs of html-video,
+agent-video-toolkit, leclap, kinetograph and gl-transitions were read. The ideas that fit are built in
+[GhostChatDev/ghost-video-lab](https://github.com/GhostChatDev/ghost-video-lab).
+
+| Repo | Licence | Use it for | Used in ghost-video-lab |
+|---|---|---|---|
+| https://github.com/nexu-io/html-video | Apache-2.0 | HTML video templates over HyperFrames; frame-by-frame Chromium + ffmpeg render | The render approach (our own code) |
+| https://github.com/gl-transitions/gl-transitions | MIT (444 of 447 transitions MIT, 2 BSD) | Shader transitions between shots | 4 transitions, copied unchanged with the licence |
+| https://github.com/heristop/leclap | MIT | JSON template validated before it renders, MCP/CLI | The recipe idea (our own code) |
+| https://github.com/Vanilagy/mediabunny | MPL-2.0 | Write MP4 in the browser with WebCodecs | Not yet |
+| https://github.com/ggml-org/whisper.cpp | MIT | Local captions with timestamps (WhisperX, BSD-2, for word timing) | Not yet: no audio track yet |
+| https://github.com/digitalsamba/agent-video-toolkit | MIT | Script, voice, music, render with checks; Remotion-based, cloud GPU | Ideas only (Remotion needs a company licence) |
+| https://github.com/motion-canvas/motion-canvas | MIT | Code-first explainers | Not yet |
+| https://github.com/midrender/revideo | MIT | Motion Canvas fork for rendering (moved from redotvideo) | Not yet |
+| https://github.com/0xS4N4TG/kinetograph | Apache-2.0 | Renders HTML/HyperFrames without a browser (beta 0.3.0) | Watch |
+| https://github.com/Breakthrough/PySceneDetect | BSD-3-Clause | Find the cuts in a video, for remake breakdowns | Not yet |
+| https://github.com/WyattBlue/auto-editor | Unlicense | Cut silences automatically | Not yet |
+| https://github.com/hexgrad/kokoro | Apache-2.0 | Small local voiceover model (piper is archived; piper1-gpl is GPL-3.0) | Not yet |
+| https://github.com/LottieFiles/dotlottie-web | MIT | Play Lottie animations | Not yet |
+
+Reference only: Wan2.2 and LTX-Video (Apache-2.0 code; model weights can carry their own licence) and HunyuanVideo
+(custom licence: read it first) need a large GPU. MoneyPrinterTurbo (MIT) builds shorts from stock footage, which
+this repo's rules forbid. OpenCut (MIT) is an editor for people. theatre-js has not changed since 2024; etro is GPL-3.0.
+

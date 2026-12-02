@@ -14,7 +14,7 @@ Default length: 15 seconds. Default size: 1920x1080. Default rate: 24 frames per
 | A short film from a sentence | One HTML file | A Remotion app, unless they asked |
 | Pixel game juice | Canvas plus ideas from PixelFX | The whole PixelFX repo |
 | A 3D shot | Three.js in the same HTML file | Blender |
-| An MP4 | HTML first, then say how to record it | FFmpeg inside Ghost Chat |
+| An MP4, a thumbnail or a poster | A recipe in GhostChatDev/ghost-video-lab (rendered and checked in CI) | FFmpeg inside Ghost Chat, a screen recording |
 | A remake of a video they own | A shot list in Markdown, then HTML | Uploading their video to a random site |
 
 ## Hard rules

@@ -38,7 +38,9 @@ Use this repo as project instructions. Do not paste these upstream repos into th
 2. Pick one look from `docs/looks.md`. Do not clone Lemo-Opuscar.
 3. Build one self-contained HTML file: 1920x1080, 24 fps timing, no paid API.
 4. Motion in GSAP or CSS. 3D in Three.js from a CDN, or skip 3D.
-5. If the user wants a file, tell them to record the preview, or render later with HyperFrames or FFmpeg on their own computer.
+5. If the user wants a file (MP4, a thumbnail, a poster): build it in [GhostChatDev/ghost-video-lab](https://github.com/GhostChatDev/ghost-video-lab)
+   instead. There a film is a recipe (`film.json`) in a shared look; GitHub Actions renders it frame by frame to MP4
+   and PNG, checks it, and keeps the files as the `films` artifact. Its `AGENTS.md` is the framework to follow.
 
 ## Do not
 
